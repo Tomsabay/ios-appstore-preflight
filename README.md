@@ -4,6 +4,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](scripts/ios_preflight.py)
 
+
+```bash
+# Install as an Agent Skill (Claude Code / Codex / Cursor / Antigravity / OpenClaw)
+npx skills add Tomsabay/ios-appstore-preflight
+```
 **Zero-dependency 50ms static App Store review preflight auditor & Agent Skill (`SKILL.md`) for Xcode / SwiftUI projects — catches the 12 most common Apple Review Guideline 2.1 / 2.5.1 / 3.1.1 / 4.8 / 5.1.1 rejection triggers before you upload to TestFlight or App Store Connect.**
 
 专为 iOS / SwiftUI 独立开发者与外包团队打造的零依赖提审防拒审体检工具（兼容 Xcode Build Phase / CI / Claude Code / Cursor）。
