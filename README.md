@@ -8,6 +8,8 @@
 
 专为 iOS / SwiftUI 独立开发者与外包团队打造的零依赖提审防拒审体检工具（兼容 Xcode Build Phase / CI / Claude Code / Cursor）。
 
+> **Zero-Install 50ms Online Auditor & 1v1 Rejection Rescue (EN / 中文)**: <https://stylefuse.top/ios-preflight/>
+
 ---
 
 ## 12 App Store Rejection Traps Caught Before Upload
